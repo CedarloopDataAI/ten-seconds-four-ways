@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#faf7ee">
+<meta name="description" content="A pocket archive of 29 December 2026. Compare four silent games with one ten-second playhead. Find a bloom, a pose, a stitch and a thief.">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; connect-src 'none'; font-src 'self' file:; media-src 'self' file:; img-src 'self' file: data:; frame-src 'none'; base-uri 'none'; object-src 'none'; form-action 'none'">
+<title>Ten seconds, four ways · Cedarloop 2026</title>
+<link rel="icon" href="reel.svg" type="image/svg+xml">
+<link rel="preload" href="media/s05.webp" as="image">
+<link rel="stylesheet" href="printroom.css">
+<script defer src="observations.js"></script>
+<script defer src="copy.js"></script>
+<script defer src="timeline.js"></script>
+<script defer src="reel.js"></script>
+</head>
+<body>
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+ <symbol id="i-play" viewBox="0 0 24 24"><path d="M6.4 3.9a1 1 0 0 1 1.5-.9l13 8.1q1.05.9 0 1.8l-13 8.1a1 1 0 0 1-1.5-.9Z"/></symbol>
+ <symbol id="i-pause" viewBox="0 0 24 24"><rect x="5" y="4" width="5" height="16" rx="1"/><rect x="14" y="4" width="5" height="16" rx="1"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+ <symbol id="i-back" viewBox="0 0 24 24"><path d="m11 5-7 7 7 7M4 12h16"/></symbol>
+ <symbol id="i-more" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+ <symbol id="i-next" viewBox="0 0 24 24"><path d="m13 5 7 7-7 7M20 12H4"/></symbol>
+ <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/></symbol>
+ <symbol id="i-mark" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="m9 15 6-6M7 11l-3 3a4.2 4.2 0 0 0 6 6l3-3M11 7l3-3a4.2 4.2 0 0 1 6 6l-3 3"/></symbol>
+ <symbol id="i-close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+</svg>
+<a href="#films" class="skip" data-t="skip">Jump to recordings</a>
+<div class="page">
+<header>
+ <div class="maker"><img width="34" height="34" src="reel.svg" alt=""><span>Cedarloop</span><b class="divider">/</b><span data-t="edition" class="mono">2026 archive</span></div>
+ <div class="header-right">
+  <button class="word" id="about" data-t="about">About the reel</button>
+  <button class="lang mono" id="language" aria-label="Перемкнути на українську" lang="uk">УКР</button>
+ </div>
+</header>
+<main>
+ <div class="intro">
+  <div>
+   <p class="dateline mono"><span class="awn"></span><time datetime="2026-12-29" data-t="day">29 December 2026</time></p>
+   <h1 data-t="title">Ten seconds, <em>four ways.</em></h1>
+  </div>
+  <p class="lede" data-t="lede">Four games we shipped in a day. Drag the playhead to compare them, or open a recording to solve a tiny puzzle.</p>
+ </div>
+ <div id="archive">
+  <div class="deck" id="deck">
+   <button id="play" class="play" type="button" aria-label="Play from the beginning"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+   <button id="reset" class="iconButton" type="button" aria-label="Go to the beginning"><svg class="line" aria-hidden="true"><use href="#i-reset"/></svg></button>
+   <div class="ruler">
+    <span aria-hidden="true" class="track"><i></i></span>
+    <div aria-hidden="true" class="numbers"></div>
+    <input id="time" step="1" min="0" max="300" type="range" value="150" aria-label="Recording time" aria-valuetext="5 seconds">
+   </div>
+   <output for="time" aria-live="off" class="counter"><b>05.00</b><small>s</small></output>
+   <button id="share" class="iconButton" aria-label="Copy link to this moment"><svg class="line" aria-hidden="true"><use href="#i-link"/></svg></button>
+  </div>
+  <p id="plain" class="missing" hidden></p>
+  <div id="films" class="films" aria-label="Recordings"></div>
+  <div class="details" id="details" hidden>
+    <button type="button" id="back" class="inline"><svg class="line" aria-hidden="true"><use href="#i-back"/></svg><span data-t="back">All four</span></button>
+    <div id="focus" class="focus"></div>
+    <article class="essay">
+      <p class="mono itemno" id="itemno"></p>
+      <h2 id="heading" tabindex="-1"></h2>
+      <p id="reflection"></p>
+      <section id="finder" aria-labelledby="question">
+       <h3 id="question"></h3>
+       <div id="bookmarks"></div>
+       <div id="options"></div>
+       <div class="answer" id="answer" role="status" aria-atomic="true"></div>
+       <button class="inline" id="proof" hidden><svg aria-hidden="true" class="line"><use href="#i-reset"/></svg><span></span></button>
+      </section>
+      <div class="siblings">
+        <a id="original" class="inline" href="https://cedarloopdataai.itch.io/" target="_blank" rel="noopener noreferrer"><span data-t="launch">Play the original</span><svg class="line" aria-hidden="true"><use href="#i-more"/></svg></a>
+        <button id="next" class="inline"><span></span><svg class="line" aria-hidden="true"><use href="#i-next"/></svg></button>
+      </div>
+    </article>
+  </div>
+  <div class="under">
+    <div class="progress"><span class="four" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span id="score" role="status">0 of 4 solved</span></div>
+    <p class="keys" data-t="controls"><kbd>Space</kbd> play or pause &nbsp; <kbd>←</kbd> <kbd>→</kbd> one second</p>
+    <button class="word" id="fresh" hidden data-t="clear">Reset answers</button>
+  </div>
+ </div>
+ <noscript><img alt="Honey Rewind, Tuck for Ten, Silkmates and Ten Seconds at Hotel Plume at the five-second mark." src="media/s05.webp" style="max-width:100%"><p>The frame above is the middle of all four games. Turn on JavaScript for the interactive archive.</p></noscript>
+ <section class="afterword">
+   <p class="mono dateline" data-t="entry">From the notebook</p>
+   <div>
+    <h2 data-t="closing">Why keep these ten seconds?</h2>
+    <p data-t="notes"></p>
+    <button class="inline" id="provenance"><span data-t="process">Read the capture notes</span><svg aria-hidden="true" class="line"><use href="#i-next"/></svg></button>
+   </div>
+ </section>
+</main>
+<footer><span>Cedarloop Data AI · 2026</span><span data-t="credit">Games and archive made with AI</span></footer>
+</div>
+<dialog aria-labelledby="aboutTitle" id="aboutDialog">
+ <div class="dialogTop"><p class="mono dateline" data-t="edition">2026 archive</p><button autofocus class="iconButton" id="close" aria-label="Close"><svg aria-hidden="true" class="line"><use href="#i-close"/></svg></button></div>
+ <h2 id="aboutTitle" data-t="about">About the reel</h2>
+ <div id="credits"></div>
+</dialog>
+<div id="toast" role="status"></div>
+<video id="strip" playsinline disablepictureinpicture disableremoteplayback muted aria-hidden="true" preload="none" hidden></video>
+</body>
+</html>

@@ -1,0 +1,24 @@
+{
+  "2": {
+    "cases": 400,
+    "wrong": 2000,
+    "conflicts": [
+      0,
+      1200,
+      800,
+      0
+    ],
+    "allWrongGetNear": 400
+  },
+  "3": {
+    "cases": 1600,
+    "wrong": 8000,
+    "conflicts": [
+      0,
+      5102,
+      1703,
+      1195
+    ],
+    "allWrongGetNear": 405
+  }
+}
